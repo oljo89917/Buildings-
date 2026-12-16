@@ -1,0 +1,6 @@
+{
+  "name": "Street Code: The Greaser Era",
+  "description": "1950s open-world street brawler with an operational 3D gym, underground arena, diner, clothing shop, and dynamic city life.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
